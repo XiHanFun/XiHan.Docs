@@ -3,7 +3,7 @@
 [![GitHub Star](https://img.shields.io/github/stars/XiHanFun/XiHan.Docs?style=flat&logo=github)](https://github.com/XiHanFun/XiHan.Docs)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
-[曦寒懿官方交流群](https://qm.qq.com/q/qYp1Urv3z2) 462371834 | [在线访问](https://docs.xihanfun.com)
+[曦寒懿官方交流群](https://qm.qq.com/q/VS40ld0zKs) 749791256 | [在线访问](https://docs.xihanfun.com)
 
 # XiHan.Docs
 
